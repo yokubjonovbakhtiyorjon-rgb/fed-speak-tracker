@@ -23,6 +23,29 @@
     "first_seen": "2026-10-30T17:40:01.424034+00:00"
   },
   {
+    "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+    "key": "https://federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+    "title": "Supervision and Regulation",
+    "date": "2026-11-30",
+    "date_estimated": false,
+    "speaker_id": "bowman",
+    "speaker": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision",
+    "org": "Board of Governors",
+    "tier": "board",
+    "voter": true,
+    "type": "Testimony",
+    "venue": "Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+    "topics": [
+      "Banking and supervision"
+    ],
+    "source_id": "board",
+    "source_name": "Board of Governors: speeches and testimony",
+    "priority": 1,
+    "alt_links": [],
+    "first_seen": "2026-11-30T23:59:56.256884+00:00"
+  },
+  {
     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
     "key": "https://federalreserve.gov/newsevents/speech/bowman20261125a.htm",
     "title": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
