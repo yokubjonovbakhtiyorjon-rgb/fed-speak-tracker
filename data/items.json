@@ -23,6 +23,29 @@
     "first_seen": "2026-10-30T17:40:01.424034+00:00"
   },
   {
+    "url": "https://fedinprint.org/item/fedgsq/104199",
+    "key": "https://fedinprint.org/item/fedgsq/104199",
+    "title": "Supervision and Regulation: Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+    "date": "2026-12-01",
+    "date_estimated": false,
+    "speaker_id": "bowman",
+    "speaker": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision",
+    "org": "Board of Governors",
+    "tier": "board",
+    "voter": true,
+    "type": "Testimony",
+    "venue": "",
+    "topics": [
+      "Banking and supervision"
+    ],
+    "source_id": "fip_board",
+    "source_name": "Fed in Print: Board",
+    "priority": 4,
+    "alt_links": [],
+    "first_seen": "2026-12-02T02:37:32.635182+00:00"
+  },
+  {
     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
     "key": "https://federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
     "title": "Supervision and Regulation",
