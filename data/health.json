@@ -64,8 +64,8 @@
     "name": "Fed in Print: Board",
     "url": "https://www.fedinprint.org/rss/board.rss",
     "ok": true,
-    "parsed": 10,
-    "newest": "2026-12-01",
+    "parsed": 11,
+    "newest": "2026-12-15",
     "stale": false,
     "error": null
   },
@@ -84,8 +84,8 @@
     "name": "Fed in Print: New York",
     "url": "https://www.fedinprint.org/rss/newyork.rss",
     "ok": true,
-    "parsed": 4,
-    "newest": "2026-11-23",
+    "parsed": 5,
+    "newest": "2026-12-15",
     "stale": false,
     "error": null
   },
@@ -144,7 +144,7 @@
     "name": "Fed in Print: St. Louis",
     "url": "https://www.fedinprint.org/rss/stlouis.rss",
     "ok": true,
-    "parsed": 3,
+    "parsed": 2,
     "newest": "2026-11-17",
     "stale": false,
     "error": null

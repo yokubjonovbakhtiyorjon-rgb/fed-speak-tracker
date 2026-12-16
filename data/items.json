@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://fedinprint.org/item/fedgsq/104241",
+    "key": "https://fedinprint.org/item/fedgsq/104241",
+    "title": "Supervision and Regulation: Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+    "date": "2026-12-15",
+    "date_estimated": false,
+    "speaker_id": "bowman",
+    "speaker": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision",
+    "org": "Board of Governors",
+    "tier": "board",
+    "voter": true,
+    "type": "Testimony",
+    "venue": "",
+    "topics": [
+      "Banking and supervision"
+    ],
+    "source_id": "fip_board",
+    "source_name": "Fed in Print: Board",
+    "priority": 4,
+    "alt_links": [],
+    "first_seen": "2026-12-16T04:59:10.347341+00:00"
+  },
+  {
+    "url": "https://fedinprint.org/item/fednsp/104235",
+    "key": "https://fedinprint.org/item/fednsp/104235",
+    "title": "Undiscovered Country",
+    "date": "2026-12-15",
+    "date_estimated": false,
+    "speaker_id": "williams",
+    "speaker": "John C. Williams",
+    "role": "President; FOMC Vice Chair",
+    "org": "New York",
+    "tier": "president",
+    "voter": true,
+    "type": "Speech",
+    "venue": "Remarks at the GIC College of Central Bankers Symposium, New York City.",
+    "topics": [
+      "Monetary policy",
+      "Inflation",
+      "Labor market",
+      "AI and productivity",
+      "Trade and global"
+    ],
+    "source_id": "fip_newyork",
+    "source_name": "Fed in Print: New York",
+    "priority": 4,
+    "alt_links": [],
+    "first_seen": "2026-12-16T04:59:10.347341+00:00"
+  },
+  {
     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
     "key": "https://federalreserve.gov/newsevents/speech/bowman20261215a.htm",
     "title": "Introductory Remarks",
@@ -21,7 +71,12 @@
     "source_id": "board",
     "source_name": "Board of Governors: speeches and testimony",
     "priority": 1,
-    "alt_links": [],
+    "alt_links": [
+      {
+        "url": "https://fedinprint.org/item/fedgsq/104239",
+        "source": "Fed in Print: Board"
+      }
+    ],
     "first_seen": "2026-12-15T13:58:21.928083+00:00"
   },
   {
@@ -67,7 +122,12 @@
     "source_id": "board",
     "source_name": "Board of Governors: speeches and testimony",
     "priority": 1,
-    "alt_links": [],
+    "alt_links": [
+      {
+        "url": "https://fedinprint.org/item/fedgsq/104238",
+        "source": "Fed in Print: Board"
+      }
+    ],
     "first_seen": "2026-12-12T04:04:21.507398+00:00"
   },
   {
