@@ -1,5 +1,33 @@
 [
   {
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "key": "https://federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "date": "2026-12-16",
+    "date_estimated": false,
+    "speaker_id": "bowman",
+    "speaker": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision",
+    "org": "Board of Governors",
+    "tier": "board",
+    "voter": true,
+    "type": "Speech",
+    "venue": "At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+    "topics": [
+      "Monetary policy"
+    ],
+    "source_id": "board",
+    "source_name": "Board of Governors: speeches and testimony",
+    "priority": 1,
+    "alt_links": [
+      {
+        "url": "https://fedinprint.org/item/fedgsq/104255",
+        "source": "Fed in Print: Board"
+      }
+    ],
+    "first_seen": "2026-12-16T20:13:51.997441+00:00"
+  },
+  {
     "url": "https://fedinprint.org/item/fedgsq/104241",
     "key": "https://fedinprint.org/item/fedgsq/104241",
     "title": "Supervision and Regulation: Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
