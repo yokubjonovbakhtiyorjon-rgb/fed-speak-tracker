@@ -19,7 +19,12 @@
     "source_id": "board",
     "source_name": "Board of Governors: speeches and testimony",
     "priority": 1,
-    "alt_links": [],
+    "alt_links": [
+      {
+        "url": "https://fedinprint.org/item/fedgsq/104274",
+        "source": "Fed in Print: Board"
+      }
+    ],
     "first_seen": "2026-12-18T16:41:24.724428+00:00"
   },
   {
