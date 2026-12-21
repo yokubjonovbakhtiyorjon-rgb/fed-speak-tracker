@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://www.chicagofed.org/publications/speeches/2027/jan-13-wba-midwest-economic",
+    "key": "https://chicagofed.org/publications/speeches/2027/jan-13-wba-midwest-economic",
+    "title": "Wisconsin Bankers Association Midwest Economic Forecast Forum",
+    "date": "2027-01-13",
+    "date_estimated": false,
+    "speaker_id": "goolsbee",
+    "speaker": "Austan D. Goolsbee",
+    "role": "President",
+    "org": "Chicago",
+    "tier": "president",
+    "voter": false,
+    "type": "Speech",
+    "venue": "",
+    "topics": [],
+    "source_id": "chicago_direct",
+    "source_name": "Chicago Fed: president's speaking engagements",
+    "priority": 3,
+    "alt_links": [],
+    "first_seen": "2026-12-21T20:10:02.155746+00:00"
+  },
+  {
     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
     "key": "https://federalreserve.gov/newsevents/speech/bowman20261218a.htm",
     "title": "Opening Remarks",
