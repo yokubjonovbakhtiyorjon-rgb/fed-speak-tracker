@@ -64,7 +64,7 @@
     "name": "Fed in Print: Board",
     "url": "https://www.fedinprint.org/rss/board.rss",
     "ok": true,
-    "parsed": 9,
+    "parsed": 6,
     "newest": "2026-12-18",
     "stale": false,
     "error": null
@@ -144,7 +144,7 @@
     "name": "Fed in Print: St. Louis",
     "url": "https://www.fedinprint.org/rss/stlouis.rss",
     "ok": true,
-    "parsed": 2,
+    "parsed": 1,
     "newest": "2026-11-17",
     "stale": false,
     "error": null
